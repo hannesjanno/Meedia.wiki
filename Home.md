@@ -42,10 +42,10 @@ nano /etc/init.d/halt
 
 Add this text and save:
 
-#!/bin/sh
-(
-/home/osmc/.acestream/stop_acestream.sh
-)&
+_#!/bin/sh_
+_(_
+_/home/osmc/.acestream/stop_acestream.sh_
+_)&_
 
 **Check permissions for sh-scripts**:
 
