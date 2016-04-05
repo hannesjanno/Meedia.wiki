@@ -50,6 +50,9 @@ _)&_
 **Check permissions for sh-scripts**:
 
 chmod +x /etc/init.d/rc.local
+
 chmod +x /etc/init.d/halt
+
 chmod +x /home/osmc/.acestream/start_acestream.sh
+
 chmod +x /home/osmc/.acestream/stop_acestream.sh
