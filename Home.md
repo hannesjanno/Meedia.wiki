@@ -31,10 +31,10 @@ nano /etc/init.d/rc.local
 
 And add this text and save:
 
-#!/bin/sh
-(
-/home/osmc/.acestream/start_acestream.sh --client-console --live-cache-type memory --live-cache-size 20971520 --live-buffer 60
-)&
+_#!/bin/sh_
+_(_
+_/home/osmc/.acestream/start_acestream.sh --client-console --live-cache-type memory --live-cache-size 20971520 --live-buffer 60_
+_)&_
 
 Also we must add gracefull shutdown to this:
 
